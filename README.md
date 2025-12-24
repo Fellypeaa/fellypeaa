@@ -1,10 +1,9 @@
-<img src="https://komarev.com/ghpvc/?username=fellypeaa&color=333333" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=fellypeaa&color=006bed" alt="Profile views"/>
 
 # Fellype Alves
 
 Programador web com foco em **PHP e JavaScript**, atuando no desenvolvimento de  
-**sistemas web, dashboards administrativos e integrações**, com forte interesse em  
-**automação, controle, monitoramento e organização de sistemas**.
+**sistemas web, dashboards administrativos e integrações**, com forte interesse em **automação, controle, monitoramento e organização de sistemas**.
 
 Perfil técnico, analítico e orientado a soluções escaláveis.
 
@@ -34,17 +33,21 @@ Perfil técnico, analítico e orientado a soluções escaláveis.
 
 ### Frameworks, UI e Front-end
 
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-333333?style=flat&logo=jquery&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-333333?style=flat&logo=bootstrap)
-![Materialize CSS](https://img.shields.io/badge/Materialize-333333?style=flat&logo=materializecss)
+![Materialize CSS](https://img.shields.io/badge/Materialize_CSS-333333?style=flat&logo=materializecss)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-333333?style=flat&logo=tailwind-css&logoColor=white)
+![Wordpress](https://img.shields.io/badge/Wordpress-333333?style=flat&logo=wordpress-css&logoColor=white)
+![Blogger](https://img.shields.io/badge/Blogger-333333?style=flat&logo=blogger-css&logoColor=white)
+![Tumbler](https://img.shields.io/badge/Tumbler-333333?style=flat&logo=tumbler-css&logoColor=white)
+![Rise CRM](https://img.shields.io/badge/Rise_CRM-333333?style=flat&logo=risecrm-css&logoColor=white)
 
 ---
 
 ### Bancos de Dados
 
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-01529E?style=for-the-badge&logo=mariadb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-333333?style=flat&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-333333?style=flat&logo=mariadb&logoColor=white)
 
 ---
 
@@ -73,8 +76,8 @@ Perfil técnico, analítico e orientado a soluções escaláveis.
 
 ### Sistemas Operacionais
 
-![Windows](https://img.shields.io/badge/Windows-017AD7?style=for-the-badge&logo=windows&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-E34F26?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-333333?style=flat&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-333333?style=flat&logo=linux&logoColor=black)
 
 ---
 
@@ -105,19 +108,20 @@ Perfil técnico, analítico e orientado a soluções escaláveis.
 
 ## Objetivo profissional
 
-Atuar como **Programador Web**, **Editor** e **Designer**, contribuindo para o desenvolvimento de  
-**sistemas web, integrações técnicas**, com foco em qualidade, organização e eficiência.
+Atuar como **Programador Web**, **Editor** e **Designer**, contribuindo para o desenvolvimento de **sistemas web, integrações técnicas e soluções automatizadas**, com foco em qualidade, organização e eficiência.
 
 ---
 
+
+
 ## Onde me encontrar
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-006bed?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEULINK)
 [![Gmail](https://img.shields.io/badge/Email-006bed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fellype@imagenatos.com.br)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/55SEUNUMERO)
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SEUUSUARIO)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/SEUPERFIL)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/SEUPERFIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-006bed?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEULINK)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/SEUPERFIL)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/SEUUSUARIO)
 
 [![GitHub](https://img.shields.io/github/followers/fellypeaa?label=Follow&style=social)](https://github.com/fellypeaa)
